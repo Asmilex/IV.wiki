@@ -1,0 +1,8 @@
+En esta sección se introduce una lista de blogs y recursos que he usado para ayudarme a implementarlo. O no. Es un cajón de sastre por lo pronto: 
+
+- https://www.kaggle.com/olaniyan/image-classification-using-knn
+- https://prince-canuma.medium.com/image-pre-processing-c1aec0be3edf
+- https://www.analyticsvidhya.com/blog/2020/10/create-image-classification-model-python-keras/
+- https://mylearningsinaiml.wordpress.com/deep-learning/dl4cv/first-image-classifier/
+- https://stackoverflow.com/questions/59294900/how-to-prepare-training-data-for-image-classification
+- https://medium.com/@dataturks/understanding-svms-for-image-classification-cf4f01232700
