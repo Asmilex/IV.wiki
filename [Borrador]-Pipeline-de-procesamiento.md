@@ -1,5 +1,6 @@
 Para solventar el problema del etiquetado de imágenes, se quiere implementar una pipeline de procesamiento. A continuación, se introducirá un concepto de cómo debería ser ésta (fecha de escritura: 30/09/2021).
 
+Las etiquetas [Mx] corresponden a la fase del desarrollo. Ve al [roadmap](https://github.com/Asmilex/IV/wiki/Roadmap) para conocer más detalles
 ## Lógica principal
 
 1. **Preprocesado**.
