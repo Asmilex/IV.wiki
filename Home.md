@@ -6,4 +6,4 @@ El estado de la aplicación se puede consultar en la [sección roadmap de la wik
 
 ### Para quién es esta aplicación
 
-Dirígete a [la wiki](https://github.com/Asmilex/IV/wiki/Tipos-de-usuarios) para aprender un poco más sobre quién puede usar esta aplicación.
+Dirígete a [sección tipos de usuario](https://github.com/Asmilex/IV/wiki/Tipos-de-usuarios) para aprender un poco más sobre quién puede usar esta aplicación.
