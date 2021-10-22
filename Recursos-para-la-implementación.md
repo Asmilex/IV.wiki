@@ -7,3 +7,4 @@ En esta sección se introduce una lista de blogs y recursos que he usado para ay
 - https://stackoverflow.com/questions/59294900/how-to-prepare-training-data-for-image-classification
 - https://medium.com/@dataturks/understanding-svms-for-image-classification-cf4f01232700
 - [Uso de Pillow](https://auth0.com/blog/image-processing-in-python-with-pillow/)
+- [Cómo usar pytest](https://realpython.com/pytest-python-testing/)
