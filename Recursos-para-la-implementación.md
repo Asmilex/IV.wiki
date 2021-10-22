@@ -6,3 +6,4 @@ En esta sección se introduce una lista de blogs y recursos que he usado para ay
 - https://mylearningsinaiml.wordpress.com/deep-learning/dl4cv/first-image-classifier/
 - https://stackoverflow.com/questions/59294900/how-to-prepare-training-data-for-image-classification
 - https://medium.com/@dataturks/understanding-svms-for-image-classification-cf4f01232700
+- [Uso de Pillow](https://auth0.com/blog/image-processing-in-python-with-pillow/)
