@@ -8,3 +8,6 @@ En esta sección se introduce una lista de blogs y recursos que he usado para ay
 - https://medium.com/@dataturks/understanding-svms-for-image-classification-cf4f01232700
 - [Uso de Pillow](https://auth0.com/blog/image-processing-in-python-with-pillow/)
 - [Cómo usar pytest](https://realpython.com/pytest-python-testing/)
+
+Debería considerar cv2 para tratar las imágenes en vez de Pillow. Un par de tutoriales buenos:
+- [Extracción de características principales](https://www.analyticsvidhya.com/blog/2019/08/3-techniques-extract-features-from-image-data-machine-learning-python/)
