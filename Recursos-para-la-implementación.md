@@ -5,7 +5,6 @@ En esta sección se introduce una lista de blogs y recursos que he usado para ay
 - https://www.analyticsvidhya.com/blog/2020/10/create-image-classification-model-python-keras/
 - https://mylearningsinaiml.wordpress.com/deep-learning/dl4cv/first-image-classifier/
 - https://stackoverflow.com/questions/59294900/how-to-prepare-training-data-for-image-classification
-- [Uso de Pillow](https://auth0.com/blog/image-processing-in-python-with-pillow/)
 - [Cómo usar pytest](https://realpython.com/pytest-python-testing/)
 
 Tutoriales de extracción de características principales:
