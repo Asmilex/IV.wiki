@@ -11,3 +11,6 @@ En esta sección se introduce una lista de blogs y recursos que he usado para ay
 Tutoriales de extracción de características principales:
 - [Extracción de características principales con opencv2](https://www.analyticsvidhya.com/blog/2019/08/3-techniques-extract-features-from-image-data-machine-learning-python/)
 - [Más extracción, y esta vez con funciones específicas que parecen útiles](https://medium.com/@dataturks/understanding-svms-for-image-classification-cf4f01232700)
+
+Loggers: 
+- [Tutorial útil](https://realpython.com/python-logging/). (*Utiliza el reader del navegador, que la página es horrible*)
