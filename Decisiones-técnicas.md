@@ -2,6 +2,15 @@ En esta página discutiremos las decisiones técnicas tomadas a lo largo del des
 
 ## Librerías de Python
 
+WIP
+
+- Poetry
+- Taskipy
+- Pytest
+- Opencv
+- toml 
+- pycompile
+
 ## Docker
 
 Hemos generado un contenedor de Docker para realizar el testeo de las fuentes en diferentes versiones de Python. Se encuentra en [asmilex/iv en Dockerhub](https://hub.docker.com/r/asmilex/iv).
@@ -14,3 +23,12 @@ Como muestra este blog, hay motivos sólidos para escoger la [imagen base](https
 
 ## Integración continua 
 
+WIP
+
+Desarrollo en #27.
+
+- CircleCI (por qué: configuración, gratuito, integración con Github).
+  - Linting con black (por qué Black y no pylint, flake8 u otros).
+  - Testeo con contenedores diferentes versiones del contenedor asmilex/iv, matrices, versiones de Python.
+- Actions
+- Problemas de Travis. 
