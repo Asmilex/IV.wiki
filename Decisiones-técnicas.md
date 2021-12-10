@@ -2,14 +2,13 @@ En esta página discutiremos las decisiones técnicas tomadas a lo largo del des
 
 ## Librerías de Python
 
-WIP
-
-- Poetry
-- Taskipy
-- Pytest
-- Opencv
-- toml 
-- pycompile
+- Se ha escogido [Poetry](https://python-poetry.org/). Es un gestor muy sencillo, que funciona bien y es fácil de usar. Además, es de los más recomendados por la comunidad. Presenta varios puntos fuertes que lo ponen por encima de Invoke: 
+  1. Facilidad para configurarlo: el uso de ficheros TOML simplifica la configuración necesaria.
+  2. Se le pueden acoplar extensiones para complementar el ecosistema. 
+- Taskipy es una de las extensiones mencionadas anteriormente. Es el task runner que hemos elegido. Su mayor punto fuerte es la facilidad de instalación y creación de tareas. La integración con Poetry es su mayor punto fuerte.
+- Como framework de testeo se ha escogido Pytest. La decisión ha sido sencilla: es el framework adoptado por la comunidad. Funciona de forma muy sólida y su uso extendido permite encontrar fácilmente documentación.
+- Para el preprocesamiento de imágenes se utiliza OpenCV. Tras considerar otras librerías de ML y visión por computador, finalmente se eligió esta. Se utiliza para la extracción de características.
+- Dado que Poetry usa toml por detrás, necesitamos instalar esta dependencia. Por tanto, aprovecharemos para almacenar la configuración de Vin en toml. En general, este tipo de archivos presentan un buen punto medio en la escala de complejidad, siendo JSON uno de los más sencillos y YAML uno de los más potentes. Podríamos haber considerado YAML, pero debido a Poetry, no merece la pena añadir otra dependencia más.
 
 ## Docker
 
