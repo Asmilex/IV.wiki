@@ -22,12 +22,9 @@ Como muestra este blog, hay motivos sólidos para escoger la [imagen base](https
 
 ## Integración continua 
 
-WIP
-
-Desarrollo en #27.
-
-- CircleCI (por qué: configuración, gratuito, integración con Github).
-  - Linting con black (por qué Black y no pylint, flake8 u otros).
-  - Testeo con contenedores diferentes versiones del contenedor asmilex/iv, matrices, versiones de Python.
-- Actions
-- Problemas de Travis. 
+Se han explorado diversos sistemas de integración continua. Principalmente, Travis, Actions y CircleCI. 
+- Travis fue el principal sistema por el que se optó al principio. Sin embargo, presentó numerosos problemas. Entre ellos, la necesidad de usar tarjeta de crédito para iniciar el sistema, el [leak de claves](https://arstechnica.com/information-technology/2021/09/travis-ci-flaw-exposed-secrets-for-thousands-of-open-source-projects/) que tuvieron hace unos meses y su nefasto control de daños. Aunque es una opción muy sólida, y la asignatura estaba pensada para usarlo, al final optamos por los otros dos. 
+- CircleCI funciona de manera similar a Travis. Aunque hay que habilitar el [checks API](https://docs.github.com/en/rest/reference/checks) y el setup fue un poco tedioso, el resto de la experiencia fue muy satisfactoria. La configuración inicial fue sencilla y su template estuvo bien documentada. Se ha utilizado para proveer los siguientes servicios: 
+  - Linting mediante [black](https://pypi.org/project/black/). Se ha escogido black por las similitudes con mi estilo de programación personal. Hay muchos otros linters disponibles, como flake8 y pylint, tan buenas como black. 
+  - Testeo con contenedores diferentes versiones del contenedor asmilex/iv mediante matrices. Las dependencias del programa fuerzan a que la versión de Python esté comprendida entre la 3.8 y la 3.10, así que probarlas todas fue lo más intuitivo. 
+- Las Github Actions se han usado para construir los contenedores correspondientes de cada versión y subirlos a Dockerhub. Las Actions de la comunidad son muy cómodas, y resultó muy sencillo implementar este sistema.  
