@@ -8,7 +8,7 @@ En esta página discutiremos las decisiones técnicas tomadas a lo largo del des
 - [Taskipy](https://github.com/illBeRoy/taskipy) es una de las extensiones mencionadas anteriormente. Es el task runner que hemos elegido. Su mayor punto fuerte es la facilidad de instalación y creación de tareas. La integración con Poetry es su mayor punto fuerte.
 - Como framework de testeo se ha escogido [Pytest](https://docs.pytest.org/en/6.2.x/). La decisión ha sido sencilla: es el framework adoptado por la comunidad. Funciona de forma muy sólida y su uso extendido permite encontrar fácilmente documentación.
 - Para el preprocesamiento de imágenes se utiliza [OpenCV](https://opencv.org/). Tras considerar otras librerías de ML y visión por computador, finalmente se eligió esta. Se utiliza para la extracción de características.
-- Dado que Poetry usa **toml** por detrás, necesitamos instalar esta dependencia. Por tanto, aprovecharemos para almacenar la configuración de Vin en toml. En general, este tipo de archivos presentan un buen punto medio en la escala de complejidad, siendo JSON uno de los más sencillos y YAML uno de los más potentes. Podríamos haber considerado YAML, pero debido a Poetry, no merece la pena añadir otra dependencia más.
+
 
 ## Docker
 
